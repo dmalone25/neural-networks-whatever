@@ -1,0 +1,14 @@
+- figure out how to get mnist data
+- start implementing (NO DATA STRUCTURES YET)
+    - start making matrix multiplications
+    - then make perceptrons
+- brush up on testing
+- do tests
+    - do matrix tests first
+    - then do perceptron tests
+
+Roadmap:
+- MLP
+- then CNN
+- then use CUDA (same)
+- then do GPT-2 in CUDA
